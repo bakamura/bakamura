@@ -16,7 +16,7 @@ Interested in full-stack development, backend engineering, cloud technologies, a
 ### Ivayami
 C#, Unity
 
-### Premier Pix Football
+### Pix Football Manager
 C#, Unity, Client-Server Architecture, IAP (Steam)
 
 ### Matica
