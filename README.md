@@ -1,35 +1,27 @@
-## About Me
-I am Pedro Nakamura, Gameplay Programmer.
+# About Me
 
-I mostly use Unity + Visual Studio (C#), but am able to handle C++ & Java.
-Enroled in College at PUC-SP (Sao Paulo, Brazil) until Dec/2024.
+Software Engineer primarily working with **C# and C++**, with experience in **Unity, Unreal Engine, VR development, and client-server architecture**, focusing on making code reliable and scalable.
 
-Currently a generalist, but I really enjoy more developing UI and Player/Controls behaviour.
-Learning more about multiplayer / networking. (as of Jun/2024)
+Interested in full-stack development, backend engineering, cloud technologies, and AI.
 
-Highly Interested in Game Design, this help me develop modular tools that can be changed easily by designers without needing more code
+## Technologies & Tools
 
-If you want to contact me, please do so through my LinkedIn profile
+- **Languages:** C#, C++, PowerShell
+- **Frameworks & Engines:** .NET, Unity, Unreal Engine
+- **Cloud:** Microsoft Azure, AWS
+- **Development:** Git, Full-Stack Development, Client-Server Architecture, API Integration, Object-Oriented Programming (OOP), Virtual Reality (VR)
 
-### Here are some footage of my projects:
+## Projects
 
-**Dashing Dasher:**
-Casual game of single input, download at this [Link](https://play.google.com/store/apps/details?id=com.zetazash.com.unity.dasher) to PlayStore
+### Ivayami
+C#, Unity
 
-![](https://raw.githubusercontent.com/bakamura/bakamura/main/Dasher_GIF_0.gif)
-![](https://raw.githubusercontent.com/bakamura/bakamura/main/Dasher_GIF_1.gif)
+### Premier Pix Football
+C#, Unity, Client-Server Architecture, IAP (Steam)
 
-<!--
-**bakamura/bakamura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Matica
+C#, Unity, IAP (Android / iOS), Ads API, Touch Controls
 
-Here are some ideas to get you started:
+## Contact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LinkedIn: https://www.linkedin.com/in/bakamura/
